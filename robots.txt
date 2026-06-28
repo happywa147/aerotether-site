@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happywa147.github.io/aerotether-site/sitemap.xml
